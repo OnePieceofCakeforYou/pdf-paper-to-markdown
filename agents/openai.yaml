@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Paper to Markdown"
+  short_description: "Convert papers and OpenReview discussions to Markdown"
+  default_prompt: "Use $pdf-paper-to-markdown to convert or repair the requested paper with PDF-verified text, math, figures and tables, or export an OpenReview discussion as original and translated Markdown. Translate directly from the source yourself, without translation engines."
